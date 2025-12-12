@@ -1,0 +1,17 @@
+### get all notes
+GET http://localhost:3001/api/notes
+
+### get one note
+GET http://localhost:3001/api/notes/2
+
+### add note
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+    "content": "this is a new note",
+    "important": true
+}
+
+### delete a note
+DELETE http://localhost:3001/api/notes/2
